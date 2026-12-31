@@ -1,0 +1,1 @@
+# school-member-club-badges-python
